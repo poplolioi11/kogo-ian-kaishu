@@ -1,4 +1,4 @@
-# 庚午醫案會集（RB00002360） / Kōgo ian kaishū: Transcription Dataset
+# 庚午醫案會集(京都大學 RB00002360,寫本)轉錄 / Kōgo ian kaishū: Transcription
 
 底本為京都大學附屬圖書館富士川文庫藏抄本 RB00002360，索書號 コ/148。京都大學附屬圖書館富士川文庫藏一冊和裝中本抄本。館目題為「庚午医案会集」，卷首原題「庚午醫案會集」。 [館目](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002360) · [館藏 IIIF](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002360/manifest.json)
 
@@ -32,3 +32,13 @@ The two independent readings used the same fixed source images. Claude produced 
 曲宸宇（Chu, Chen-Yu）。2026。庚午醫案會集（RB00002360） / Kōgo ian kaishū: Transcription Dataset。v0.1.0。資料集。 [固定發行](https://github.com/poplolioi11/kogo-ian-kaishu/releases/tag/v0.1.0) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [版本 DOI](https://doi.org/10.5281/zenodo.24531812) · [系列 DOI](https://doi.org/10.5281/zenodo.24531811)
 
 `PACKAGE-SHA256SUMS.txt` 對應固定 v0.1.0 發行包。此頁與引用檔在 GitHub `main` 補列經公開讀回核對的 Zenodo DOI。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.1.0 收錄 21 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.1.0 固定發行包](https://github.com/poplolioi11/kogo-ian-kaishu/releases/tag/v0.1.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
