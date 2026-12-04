@@ -1,5 +1,7 @@
-# 權利與再利用
+# Rights · 權利
 
-《庚午醫案會集》由京都大學附屬圖書館所藏。該館公告原資料保護期已滿，館藏圖像可依所藏署名等條件二次利用。本資料集提供可回圖的文字轉錄。引用時請保留來源、館藏與整理版本。 [固定底本](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002360/manifest.json) · [京都大學二次利用條件](https://rmda.kulib.kyoto-u.ac.jp/reuse)
+底本由京都大學附屬圖書館富士川文庫提供。京都大學的數位化政策確認收錄的原件已過著作權保護期。館方影像的再利用依館方條件。本封存公開文字轉錄和說明，曲宸宇新增可受保護的說明與編排採 CC BY 4.0。
 
-曲宸宇新增且可受著作權保護的說明及整理編排採 Creative Commons Attribution 4.0 International。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+The supporting transcription and editorial documentation are released as text. Kyoto University Library's policy governs reuse of the catalogue images. CC BY 4.0 applies to the new editorial content where copyright subsists.
+
+[館方書目](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002360) · [館方再利用條件](https://rmda.kulib.kyoto-u.ac.jp/reuse) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

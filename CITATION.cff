@@ -1,10 +1,5 @@
 {
-  "cff-version": "1.2.0",
-  "type": "dataset",
-  "title": "庚午醫案會集(京都大學 RB00002360,寫本)轉錄 / Kōgo ian kaishū: Transcription",
-  "message": "If you use this dataset, cite this version and the source copy.",
-  "version": "0.1.0",
-  "date-released": "2026-11-24",
+  "abstract": "Kōgo ian kaishū is held by the Fujikawa Collection of Kyoto University Library (RB00002360). This Japanese manuscript preserves clinical cases, observations and historical care. It supports research on medical case writing and the circulation of practical medical knowledge in Japan. This AI-assisted edition covers all 21 source images with 423 linked units in reading and column TXT, JSON and TEI P5. Uncertain readings are marked. It has not undergone expert review.",
   "authors": [
     {
       "family-names": "Chu",
@@ -13,47 +8,49 @@
       "website": "https://github.com/poplolioi11"
     }
   ],
-  "url": "https://github.com/poplolioi11/kogo-ian-kaishu/releases/tag/v0.1.0",
-  "repository-code": "https://github.com/poplolioi11/kogo-ian-kaishu",
-  "abstract": "Kōgo ian kaishū is a Japanese manuscript of medical cases in two parts bound as one volume. It opens with a dated assignment and records cases in a mixture of kanji and katakana. Formula names accompanied by passages introduced as comments show how case narratives, prescriptions and criticism were arranged. The manuscript offers evidence for the study of case writing and case-based medical instruction in historical Japan. This dataset uses 21 fixed images from the Fujikawa Collection, Kyoto University Main Library, record RB00002360. The main text is transcribed from 19 pages. The AI-reviewed JSON, TXT and TEI transcription records 594 unresolved comparison items from the primary review. Full human collation is outstanding.",
+  "cff-version": "1.2.0",
+  "doi": "10.5281/zenodo.24812456",
   "keywords": [
     "醫學史",
     "History of Medicine",
     "日本醫學史",
     "History of Japanese Medicine",
-    "歷史病例",
-    "Historical Case Records",
-    "醫學教育",
-    "Medical Education",
-    "醫案抄本",
-    "Medical case manuscripts",
-    "上下卷",
-    "Two-part manuscripts",
-    "宿題",
-    "Medical assignments",
-    "醫案評語",
-    "Medical case commentary",
-    "漢字片假名交書",
-    "Mixed kanji and katakana",
-    "方名",
-    "Formula names",
-    "醫療紀錄",
-    "Medical records",
+    "漢文訓讀",
+    "Kanbun Kundoku",
     "日本醫學",
-    "Japanese medicine",
-    "Medical case records",
-    "醫案",
-    "Medical manuscripts",
+    "Japanese Medicine",
     "醫學寫本",
-    "Katakana",
-    "片假名"
+    "Medical Manuscripts",
+    "醫案",
+    "Medical Case Records",
+    "臨床觀察",
+    "Clinical Observation",
+    "歷史診療",
+    "Historical Clinical Practice",
+    "庚午醫案會集",
+    "Kōgo ian kaishū",
+    "RB00002360"
   ],
-  "doi": "10.5281/zenodo.24531812",
-  "identifiers": [
+  "message": "請引用作品版本並附原圖位置。 Cite the edition and source canvas.",
+  "references": [
     {
-      "type": "doi",
-      "value": "10.5281/zenodo.24531811",
-      "description": "Zenodo series DOI for all versions"
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914",
+          "website": "https://github.com/poplolioi11"
+        }
+      ],
+      "doi": "10.5281/zenodo.24531812",
+      "title": "庚午醫案會集（RB00002360） / Kōgo ian kaishū: Transcription Dataset",
+      "type": "data",
+      "version": "0.1.0"
     }
-  ]
+  ],
+  "repository-code": "https://github.com/poplolioi11/kogo-ian-kaishu",
+  "title": "庚午醫案會集(京都大學 RB00002360,寫本)轉錄 / Kōgo ian kaishū: Transcription",
+  "type": "dataset",
+  "url": "https://doi.org/10.5281/zenodo.24812456",
+  "version": "0.2.0"
 }
