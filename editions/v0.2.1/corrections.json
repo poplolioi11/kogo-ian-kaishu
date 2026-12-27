@@ -1,0 +1,221 @@
+{
+  "title": "庚午醫案會集",
+  "series": "10.5281/zenodo.24531811",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24812456",
+  "source_zip_sha256": "299c97c789a0b2dd3d42c792f0d280e3bef2e2285506b7d36140defc3279d3fa",
+  "source_document_sha256": "8bff1c80ad4872501bf0e51018d403a9fa295a05a6ccd1b0ff27d91c761dd7a7",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "entries": [
+    {
+      "id": "C001",
+      "source_image_sha256": "5ed65b12bb11103de84e1fe871d520c3cfb2f9602338504ce966715102353818",
+      "page": 11,
+      "unit": "p011-c003",
+      "position": {
+        "old": [
+          4,
+          5
+        ],
+        "new": [
+          4,
+          5
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "口",
+      "after": "心",
+      "alternative": null,
+      "evidence": "開口兩折與圖16第14欄「心下」一致，與同頁第15欄「口」的框形相異。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C002",
+      "source_image_sha256": "5ed65b12bb11103de84e1fe871d520c3cfb2f9602338504ce966715102353818",
+      "page": 11,
+      "unit": "p011-c016",
+      "position": {
+        "old": [
+          12,
+          13
+        ],
+        "new": [
+          12,
+          13
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "口",
+      "after": "心",
+      "alternative": null,
+      "evidence": "開口兩折與圖16第14欄「心下」一致，與同頁第15欄「口」的框形相異。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C003",
+      "source_image_sha256": "5ed65b12bb11103de84e1fe871d520c3cfb2f9602338504ce966715102353818",
+      "page": 11,
+      "unit": "p011-c016",
+      "position": {
+        "old": [
+          22,
+          23
+        ],
+        "new": [
+          22,
+          23
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "有",
+      "after": "者",
+      "alternative": null,
+      "evidence": "症後字與本欄下者的者同形，上部交筆多於腹後的有。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C004",
+      "source_image_sha256": "5ed65b12bb11103de84e1fe871d520c3cfb2f9602338504ce966715102353818",
+      "page": 11,
+      "unit": "p011-c023",
+      "position": {
+        "old": [
+          21,
+          22
+        ],
+        "new": [
+          21,
+          22
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "口",
+      "after": "心",
+      "alternative": null,
+      "evidence": "開口兩折與圖16第14欄「心下」一致，與同頁第15欄「口」的框形相異。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C005",
+      "source_image_sha256": "5643daeb310f47a9d34a4e45102bd198643cf15a348f9e8c6b259e7a70f24191",
+      "page": 16,
+      "unit": "p016-c003",
+      "position": {
+        "old": [
+          13,
+          14
+        ],
+        "new": [
+          13,
+          14
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "有",
+      "after": "背",
+      "alternative": null,
+      "evidence": "若下字上部左右背向，下部月有內橫，符合背。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C006",
+      "source_image_sha256": "5643daeb310f47a9d34a4e45102bd198643cf15a348f9e8c6b259e7a70f24191",
+      "page": 16,
+      "unit": "p016-c009",
+      "position": {
+        "old": [
+          8,
+          9
+        ],
+        "new": [
+          8,
+          9
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "按",
+      "after": "熱",
+      "alternative": null,
+      "evidence": "症下簡筆的上彎與下部交筆，和第16圖第11、23欄的熱同形。連同後兩處校為熱結心胸。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C007",
+      "source_image_sha256": "5ed65b12bb11103de84e1fe871d520c3cfb2f9602338504ce966715102353818",
+      "page": 11,
+      "unit": "p011-c001",
+      "position": {
+        "old": [
+          6,
+          6
+        ],
+        "new": [
+          6,
+          6
+        ]
+      },
+      "decision": "待核，保留前版",
+      "kind": "待核",
+      "before": "",
+      "after": "",
+      "alternative": "圭",
+      "evidence": "苓與朮之間確有獨立墨跡，中豎貫橫，但上下兩土未能分辨。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C008",
+      "source_image_sha256": "5643daeb310f47a9d34a4e45102bd198643cf15a348f9e8c6b259e7a70f24191",
+      "page": 16,
+      "unit": "p016-c009",
+      "position": {
+        "old": [
+          9,
+          10
+        ],
+        "new": [
+          9,
+          9
+        ]
+      },
+      "decision": "採用",
+      "kind": "刪衍",
+      "before": "之",
+      "after": "",
+      "alternative": null,
+      "evidence": "症至結只隔一字。該字下部交筆與同面熱形相合，之字沒有獨立起筆。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C009",
+      "source_image_sha256": "5643daeb310f47a9d34a4e45102bd198643cf15a348f9e8c6b259e7a70f24191",
+      "page": 16,
+      "unit": "p016-c009",
+      "position": {
+        "old": [
+          11,
+          11
+        ],
+        "new": [
+          10,
+          11
+        ]
+      },
+      "decision": "採用",
+      "kind": "補漏",
+      "before": "",
+      "after": "心",
+      "alternative": null,
+      "evidence": "結下、胸上有獨立開口雙折，與同圖第14欄心字相合。",
+      "review": "AI 定點回看，未經真人校訂"
+    }
+  ]
+}
